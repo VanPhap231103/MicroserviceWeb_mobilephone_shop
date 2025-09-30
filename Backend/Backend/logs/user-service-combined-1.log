@@ -1,0 +1,8 @@
+2025-09-23T10:29:52: ✅ MongoDB connected successfully
+2025-09-23T10:29:52: 🚀 User Service (TS) running on port 5001
+2025-09-23T10:29:52: 📊 Health check: http://localhost:5001/health
+2025-09-23T10:29:52: 🔗 API Base URL: http://localhost:5001/api/users
+2025-09-23T10:31:50: ✅ MongoDB connected successfully
+2025-09-23T10:31:50: 🚀 User Service (TS) running on port 5001
+2025-09-23T10:31:50: 📊 Health check: http://localhost:5001/health
+2025-09-23T10:31:50: 🔗 API Base URL: http://localhost:5001/api/users

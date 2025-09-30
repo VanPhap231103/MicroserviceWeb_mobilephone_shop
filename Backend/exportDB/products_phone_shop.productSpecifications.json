@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "68d4aa23888ae98691af5fdd"
+  },
+  "productId": "ObjectId('68d4a93a888ae98691af5fc2')",
+  "specsId": "ObjectId('68d4a927888ae98691af5fbe')",
+  "specValue": "Màn hình OLED 6.1 inch"
+},
+{
+  "_id": {
+    "$oid": "68d4aa23888ae98691af5fde"
+  },
+  "productId": "ObjectId('68d4a93a888ae98691af5fc2')",
+  "specsId": "ObjectId('68d4a927888ae98691af5fbf')",
+  "specValue": "Camera 12MP"
+}]

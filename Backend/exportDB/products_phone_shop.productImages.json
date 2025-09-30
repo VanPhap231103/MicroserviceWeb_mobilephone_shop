@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "68d4aa12888ae98691af5fd9"
+  },
+  "productId": "ObjectId('68d4a93a888ae98691af5fc2')",
+  "name": "Ảnh mặt trước",
+  "imageUrl": "https://res.cloudinary.com/your_cloud/image/upload/iphone14-front.jpg"
+},
+{
+  "_id": {
+    "$oid": "68d4aa12888ae98691af5fda"
+  },
+  "productId": "ObjectId('68d4a93a888ae98691af5fc2')",
+  "name": "Ảnh mặt sau",
+  "imageUrl": "https://res.cloudinary.com/your_cloud/image/upload/iphone14-back.jpg"
+}]

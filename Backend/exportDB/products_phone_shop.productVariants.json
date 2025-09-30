@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "68d4a9bd888ae98691af5fcb"
+  },
+  "productId": "ObjectId('68d4a93a888ae98691af5fc2')",
+  "memoryId": "ObjectId('68d4a910888ae98691af5fba')",
+  "colorId": "ObjectId('68d4a903888ae98691af5fb6')",
+  "stock": 10,
+  "price": 25000000
+}]

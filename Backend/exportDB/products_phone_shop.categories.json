@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "68d4a8f3888ae98691af5fb2"
+  },
+  "name": "Điện thoại",
+  "nameAscii": "dien-thoai"
+},
+{
+  "_id": {
+    "$oid": "68d4a8f3888ae98691af5fb3"
+  },
+  "name": "Phụ kiện điện thoại",
+  "nameAscii": "phu-kien-dien-thoai"
+}]

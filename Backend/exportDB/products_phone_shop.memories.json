@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "68d4a910888ae98691af5fba"
+  },
+  "ram": "8GB",
+  "rom": "128GB",
+  "chipset": "A16 Bionic"
+},
+{
+  "_id": {
+    "$oid": "68d4a910888ae98691af5fbb"
+  },
+  "ram": "12GB",
+  "rom": "256GB",
+  "chipset": "Snapdragon 8 Gen 2"
+}]

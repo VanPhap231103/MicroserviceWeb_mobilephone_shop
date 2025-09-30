@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "68d4a903888ae98691af5fb6"
+  },
+  "name": "Đen",
+  "code": "#000000"
+},
+{
+  "_id": {
+    "$oid": "68d4a903888ae98691af5fb7"
+  },
+  "name": "Trắng",
+  "code": "#FFFFFF"
+}]

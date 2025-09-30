@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "68d4a927888ae98691af5fbe"
+  },
+  "specName": "Màn hình"
+},
+{
+  "_id": {
+    "$oid": "68d4a927888ae98691af5fbf"
+  },
+  "specName": "Camera"
+}]

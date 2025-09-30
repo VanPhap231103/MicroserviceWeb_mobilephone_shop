@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "68d4a93a888ae98691af5fc2"
+  },
+  "name": "iPhone 14",
+  "description": "Điện thoại Apple iPhone 14",
+  "thumbUrl": "https://res.cloudinary.com/your_cloud/image/upload/iphone14.jpg",
+  "discountPercentage": 5,
+  "slug": "iphone-14",
+  "basePrice": 25000000,
+  "brandId": "ObjectId('68d4a8a1888ae98691af5fae')",
+  "categoryId": "ObjectId('68d4a8f3888ae98691af5fb2')"
+}]

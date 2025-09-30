@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "68d4a8a1888ae98691af5fae"
+  },
+  "name": "Apple",
+  "nameAscii": "apple"
+},
+{
+  "_id": {
+    "$oid": "68d4a8a1888ae98691af5faf"
+  },
+  "name": "Samsung",
+  "nameAscii": "samsung"
+}]
